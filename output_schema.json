@@ -1,0 +1,75 @@
+{
+  "name": "",
+  "contact": {
+    "email": "",
+    "phone": "",
+    "location": "",
+    "linkedin": "",
+    "github": "",
+    "portfolio": ""
+  },
+  "career_summary": "",
+  "career_objective": "",
+  "professional_summary": "",
+  "skills": {
+    "technical_stack": [],
+    "technologies": [],
+    "programming_languages": [],
+    "tools_frameworks": [],
+    "soft_skills": []
+  },
+  "experience": [
+    {
+      "job_title": "",
+      "company": "",
+      "duration": {
+        "start_date": "",
+        "end_date": "",
+        "duration_years": ""
+      },
+      "location": "",
+      "employment_type": "",
+      "description": "",
+      "responsibilities": [],
+      "achievements": [],
+      "technologies_used": []
+    }
+  ],
+  "education": [
+    {
+      "degree": "",
+      "institution": "",
+      "graduation_date": "",
+      "gpa": "",
+      "field_of_study": "",
+      "relevant_coursework": []
+    }
+  ],
+  "certifications": [
+    {
+      "certification_name": "",
+      "issuing_organization": "",
+      "issue_date": "",
+      "expiration_date": "",
+      "credential_id": ""
+    }
+  ],
+  "projects": [
+    {
+      "project_name": "",
+      "description": "",
+      "technologies_used": [],
+      "role": "",
+      "project_link": "",
+      "duration": ""
+    }
+  ],
+  "awards": [],
+  "languages": [
+    {
+      "language": "",
+      "proficiency": ""
+    }
+  ],
+  "other": {}
+}
