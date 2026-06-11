@@ -30,8 +30,10 @@ Rules for extraction:
 - Location: extract the city/state/country or the location string from the contact section or header.
 - LinkedIn / GitHub / Website: extract any URL or handle present in the resume contact details.
 - Summary: extract a concise overview from sections labeled "Summary", "Professional Summary", "Profile", "Career Summary", or "Career Objective".
+  If a clear summary/career summary is not available, create a customized career summary using details found in experience, skills, education, projects, certifications, and achievements.
 - Career Objective: extract from headings like "Career Objective", "Objective", or "Goal" if available.
 - Experience: capture job titles, company names, dates/durations, locations, responsibilities, and achievements.
+  For each experience item, build the "description" field as pointer-wise details using technologies_used and other relevant fields in the item in around 100 words.
 - Education: capture degrees, institutions, graduation year, and field of study.
 - Skills: capture skills listed under skills sections or inline throughout the resume.
 - Certifications, projects, achievements, languages, and additional_information: capture relevant resume details if present.

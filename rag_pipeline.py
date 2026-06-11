@@ -65,7 +65,7 @@ def call_groq_client(
         model="llama-3.1-8b-instant",
         messages=messages,
         temperature=0.0,
-        max_tokens=1024
+        max_tokens=4096
     )
 
     return response.choices[0].message.content.strip()
